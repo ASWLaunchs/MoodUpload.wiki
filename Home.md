@@ -3,7 +3,7 @@
 
 <img align="center" src="https://github.com/ASWLaunchs/MoodUpload/raw/main/example/poster.png"/>
 
-@[TOC]
+[TOC]
 
 ## 一、项目技术分析
 
