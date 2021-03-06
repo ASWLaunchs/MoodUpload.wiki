@@ -60,6 +60,13 @@
 <p align="center"><img src="https://github.com/ASWLaunchs/MoodUpload/raw/main/sql/E-R.png">数据库E-R图</p>
 
 
+数据库名称为moodupload，数据库共5张。数据库及表结构如下：
+- 数据库全部表名：
+<p align="center"><img src="https://github.com/ASWLaunchs/MoodUpload/raw/main/sql/E-R.png">数据库E-R图</p>
+
+- 数据库全部表名：
+<p align="center"><img src="https://github.com/ASWLaunchs/MoodUpload/raw/main/sql/E-R.png">数据库E-R图</p>
+
 
 
 
