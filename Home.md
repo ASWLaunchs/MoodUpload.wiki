@@ -1,7 +1,7 @@
 # MoodUpload
 >网站项目名为情绪上载，你可以在这里分享你的生活心情或者浏览别人的生活心情。
 
-<img align="center" src="./example/poster.png"/>
+<img align="center" src="https://github.com/ASWLaunchs/MoodUpload/raw/main/example/poster.png"/>
 
 ## 一、项目技术分析
 
@@ -45,14 +45,14 @@
 
 ### 3.2系统功能结构图及说明
 不分前后台功能结构图如下：
-<p align="center"><img src="./example/functionandstruction.png"></p>
+<p align="center"><img src="https://github.com/ASWLaunchs/MoodUpload/raw/main/example/functionandstruction.png"></p>
 
 ### 3.3系统操作流程图及流程描述
 - 用户的系统流程图
-<p align="center"><img src="./example/user_processingstream.png"></p>
+<p align="center"><img src="https://github.com/ASWLaunchs/MoodUpload/raw/main/example/user_processingstream.png"></p>
 
 - 管理员的系统流程图
-<p align="center"><img src="./example/admin_processingstream.png"></p>
+<p align="center"><img src="https://github.com/ASWLaunchs/MoodUpload/raw/main/example/admin_processingstream.png"></p>
 
 
 
