@@ -56,16 +56,26 @@
 
 ## 四、数据库设计
 
-数据库E-R图：
 <p align="center"><img src="https://github.com/ASWLaunchs/MoodUpload/raw/main/sql/E-R.png">数据库E-R图</p>
 
 
-数据库名称为moodupload，数据库共5张。数据库及表结构如下：
-- 数据库全部表名：
-<p align="center"><img src="https://github.com/ASWLaunchs/MoodUpload/raw/main/sql/E-R.png">数据库E-R图</p>
+数据库名称为moodupload，数据库共5张数据表。数据库及表结构如下：
+<p align="center"><img src="https://github.com/ASWLaunchs/MoodUpload/raw/main/sql/databases.png">数据库全部表图</p>
 
-- 数据库全部表名：
-<p align="center"><img src="https://github.com/ASWLaunchs/MoodUpload/raw/main/sql/E-R.png">数据库E-R图</p>
+<p align="center"><img src="https://github.com/ASWLaunchs/MoodUpload/raw/main/sql/table_admin.png">Admin（管理员）数据表</p>
+>说明:passwd采用md5()加密
+
+<p align="center"><img src="https://github.com/ASWLaunchs/MoodUpload/raw/main/sql/table_comments.png">Comments (弹幕)数据表</p>
+
+<p align="center"><img src="https://github.com/ASWLaunchs/MoodUpload/raw/main/sql/table_multimedia.png">Multimedia (媒体信息)数据表</p>
+
+<p align="center"><img src="https://github.com/ASWLaunchs/MoodUpload/raw/main/sql/table_comments.png">Comments (弹幕)数据表</p>
+
+<p align="center"><img src="https://github.com/ASWLaunchs/MoodUpload/raw/main/sql/table_officealinfo.png">Officialinfo(官方信息)数据表</p>
+
+<p align="center"><img src="https://github.com/ASWLaunchs/MoodUpload/raw/main/sql/table_users.png">Users(用户)数据表</p>
+
+<p align="center"><img src="https://github.com/ASWLaunchs/MoodUpload/raw/main/sql/table_usersdata.png">Users(用户)数据表UsersData(用户数据)数据表</p>
 
 
 
