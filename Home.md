@@ -81,7 +81,7 @@
 <p align="center"><img src="https://github.com/ASWLaunchs/MoodUpload/raw/main/sql/table_comments.png"></p>
 
 - Officialinfo(官方信息)数据表
-<p align="center"><img src="https://github.com/ASWLaunchs/MoodUpload/raw/main/sql/table_officealinfo.png"></p>
+<p align="center"><img src="https://github.com/ASWLaunchs/MoodUpload/raw/main/sql/table_officialinfo.png"></p>
 
 - Users(用户)数据表
 <p align="center"><img src="https://github.com/ASWLaunchs/MoodUpload/raw/main/sql/table_users.png"></p>
