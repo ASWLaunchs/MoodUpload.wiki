@@ -54,6 +54,12 @@
 - 管理员的系统流程图
 <p align="center"><img src="https://github.com/ASWLaunchs/MoodUpload/raw/main/example/admin_processingstream.png"></p>
 
+## 四、数据库设计
+
+数据库E-R图：
+<p align="center"><img src="https://github.com/ASWLaunchs/MoodUpload/raw/main/sql/E-R.png">数据库E-R图</p>
+
+
 
 
 
